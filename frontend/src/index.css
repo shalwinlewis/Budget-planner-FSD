@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 min-h-screen font-sans text-gray-100;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-gray-800 rounded-xl shadow-lg p-6 transition-all duration-300 hover:shadow-2xl border border-gray-700;
+  }
+
+  .stat-card {
+    @apply bg-gray-800 rounded-xl p-6 transition-all duration-300 hover:shadow-2xl border-l-4;
+  }
+
+  .stat-card-income {
+    @apply stat-card border-green-500;
+  }
+
+  .stat-card-expense {
+    @apply stat-card border-red-500;
+  }
+
+  .stat-card-balance {
+    @apply stat-card border-blue-500 bg-blue-600;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold shadow-md hover:bg-blue-700 hover:shadow-lg transform hover:-translate-y-0.5 transition-all duration-200;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-700 text-white px-6 py-3 rounded-lg font-semibold shadow-md hover:bg-gray-600 hover:shadow-lg transform hover:-translate-y-0.5 transition-all duration-200;
+  }
+
+  .btn-outline {
+    @apply border-2 border-gray-600 text-gray-300 px-6 py-3 rounded-lg font-semibold hover:bg-gray-700 transition-all duration-200;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-gray-700 border-2 border-gray-600 text-gray-100 rounded-lg focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 outline-none transition-all duration-200 placeholder-gray-400;
+  }
+
+  .glass-card {
+    @apply bg-gray-800/90 backdrop-blur-lg rounded-xl shadow-xl p-6 border border-gray-700;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent;
+  }
+
+  .transaction-item {
+    @apply flex justify-between items-center p-4 bg-gray-800 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700;
+  }
+
+  .toggle-btn {
+    @apply px-6 py-2 rounded-lg font-medium transition-all duration-200;
+  }
+
+  .toggle-btn-active {
+    @apply bg-blue-600 text-white;
+  }
+
+  .toggle-btn-inactive {
+    @apply bg-gray-700 text-gray-300 hover:bg-gray-600;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
